@@ -1,0 +1,73 @@
+//Variable.scss
+
+$bg_color: #f4f5f7;
+$base_color: #ffffff;
+$primary_color: #1f1f1f;
+$two_color: #057e01;
+$three_color: #808080;
+$four_color: #616161;
+$six_color: #d6d6d6;
+$seven_color: #f9f9fb;
+$family: "Plus Jakarta Sans", sans-serif;
+$x_large_size: 18px;
+$large_size: 16px;
+$medium_size: 15px;
+$regular_size: 14px;
+$small_size: 12px;
+
+//Media
+
+//X_Large
+@mixin x_large() {
+  @media only screen and (max-width: 1400px) {
+    @content;
+  }
+}
+//Large
+@mixin large() {
+  @media only screen and (max-width: 1200px) {
+    @content;
+  }
+}
+//Notebook
+@mixin notebook() {
+  @media only screen and (max-width: 992px) {
+    @content;
+  }
+}
+//Tablet
+@mixin tablet() {
+  @media only screen and (max-width: 768px) {
+    @content;
+  }
+}
+//X_Tablet
+@mixin x_tablet() {
+  @media only screen and (max-width: 575px) {
+    @content;
+  }
+}
+//Mobil
+@mixin mobil() {
+  @media only screen and (max-width: 480px) {
+    @content;
+  }
+}
+//Small
+@mixin small() {
+  @media only screen and (max-width: 350px) {
+    @content;
+  }
+}
+//X_Small
+@mixin x_small() {
+  @media only screen and (max-width: 250px) {
+    @content;
+  }
+}
+
+//Align_İtems
+.align_items {
+  display: flex;
+  align-items: center;
+}
